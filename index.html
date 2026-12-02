@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Surrey Youth Volunteer Directory</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌼</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<a class="skip" href="#listings">Skip to listings</a>
+<header class="site-header"><div class="container">
+  <a class="brand" href="index.html">Surrey <span>Youth</span> Volunteers</a>
+  <nav class="nav" aria-label="Main"><a href="index.html" aria-current="page">Browse</a><a href="about.html">About &amp; FAQ</a><a href="#" data-link="submit">Submit</a></nav>
+</div></header>
+<section class="hero"><div class="container">
+  <h1>Find a way to <em>give back</em> in Surrey</h1>
+  <p>Volunteer opportunities for high schoolers. Filter by interest, neighbourhood and your age, then apply directly with the organization.</p>
+  <a class="btn btn-primary" href="#listings">Browse opportunities</a>
+  <a class="btn btn-outline" href="#" data-link="submit">Submit an opportunity</a>
+</div></section>
+<main class="container" id="listings">
+  <form class="filters" id="filters" role="search" onsubmit="return false">
+    <div><label for="q">Search</label><input id="q" type="search" placeholder="Animals, library, food bank…" autocomplete="off"></div>
+    <div><label for="cat">Category</label><select id="cat"><option>All</option></select></div>
+    <div><label for="hood">Neighbourhood</label><select id="hood"><option>All</option></select></div>
+    <div><label for="time">Time commitment</label><select id="time"><option>All</option></select></div>
+    <div><label for="age">My age</label><select id="age"><option>Any</option></select></div>
+    <div><label class="check"><input id="remote" type="checkbox"> Remote option</label><button type="button" class="btn-link" id="reset">Clear filters</button></div>
+  </form>
+  <p class="results-count" id="count" aria-live="polite">Loading…</p>
+  <div class="state" id="loading" role="status">Loading opportunities…</div>
+  <div class="state error" id="error" hidden role="alert"><h2>Couldn't load listings</h2><p>Please refresh the page or try again later.</p></div>
+  <div class="state" id="none" hidden><h2>Listings are coming soon</h2><p>Know an organization that welcomes teen volunteers? <a href="#" data-link="submit">Submit it here</a>.</p></div>
+  <div class="state" id="empty" hidden><h2>No matches</h2><p>Try removing a filter or searching a different word.</p></div>
+  <div class="grid" id="grid"></div>
+  <p class="notice"><strong>Before you apply:</strong> listings are informational and not endorsements. Tell a parent or guardian, and only share personal details through the organization's official channels.</p>
+</main>
+<footer class="site-footer"><div class="container">Made by students in Surrey · <a href="about.html">About &amp; FAQ</a> · <a href="#" data-link="report">Report a listing</a></div></footer>
+<script src="app.js"></script>
+</body></html>

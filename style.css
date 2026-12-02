@@ -1,0 +1,81 @@
+/* Surrey Youth Volunteer Directory – green & marigold theme */
+:root{
+  --green-900:#143D2E; --green-700:#1F5C45; --green-500:#3C8A66; --green-100:#E4F0E8;
+  --marigold-600:#D98A00; --marigold-500:#F4A91F; --marigold-200:#FBDF9B; --cream:#FFF8E7;
+  --ink:#1B2A22; --muted:#55645B; --card:#FFFFFF; --line:#E3DCC8;
+  --radius:14px; --shadow:0 2px 10px rgba(20,61,46,.10);
+  --font:"Nunito","Segoe UI",system-ui,-apple-system,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--cream:#101C16;--card:#18271F;--ink:#F2EEDF;--muted:#B5C2B9;--line:#2A3D32;--green-100:#1E3A2D;--green-700:#7CC9A0;--shadow:none}
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--font);background:var(--cream);color:var(--ink);line-height:1.55}
+a{color:var(--green-700)} a:hover{color:var(--marigold-600)}
+:focus-visible{outline:3px solid var(--marigold-500);outline-offset:2px}
+.container{max-width:1100px;margin:0 auto;padding:0 1.25rem}
+
+/* Header & hero */
+.site-header{background:var(--green-900);color:#fff;border-bottom:4px solid var(--marigold-500)}
+.site-header .container{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.9rem;flex-wrap:wrap}
+.brand{font-weight:800;font-size:1.15rem;color:#fff;text-decoration:none}
+.brand span{color:var(--marigold-500)}
+.nav a{color:#fff;text-decoration:none;margin-left:1.1rem;font-weight:600}
+.nav a:hover{color:var(--marigold-500)}
+.hero{background:linear-gradient(135deg,var(--green-700),var(--green-900));color:#fff;padding:3rem 0 4rem}
+.hero h1{font-size:clamp(1.8rem,5vw,2.8rem);margin:0 0 .5rem;line-height:1.15}
+.hero h1 em{font-style:normal;color:var(--marigold-500)}
+.hero p{max-width:40rem;font-size:1.1rem;margin:0 0 1.25rem;color:#E4F0E8}
+
+/* Buttons */
+.btn{display:inline-block;padding:.65rem 1.2rem;border-radius:999px;font-weight:800;text-decoration:none;border:2px solid transparent;cursor:pointer;font:inherit;font-weight:800}
+.btn-primary{background:var(--marigold-500);color:#1B2A22}
+.btn-primary:hover{background:var(--marigold-200);color:#1B2A22}
+.btn-outline{border-color:#fff;color:#fff;background:transparent}
+.btn-outline:hover{background:#fff;color:var(--green-900)}
+.btn-green{background:var(--green-700);color:#fff}
+.btn-green:hover{background:var(--green-900);color:#fff}
+
+/* Filters */
+.filters{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:1rem;margin-top:-2.2rem;display:grid;gap:.75rem;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));position:relative}
+.filters label{display:block;font-size:.8rem;font-weight:800;color:var(--muted);margin-bottom:.2rem;text-transform:uppercase;letter-spacing:.03em}
+.filters input,.filters select{width:100%;padding:.55rem .7rem;border:2px solid var(--line);border-radius:10px;font:inherit;background:var(--card);color:var(--ink)}
+.filters input:focus,.filters select:focus{border-color:var(--green-500)}
+.results-count{margin:1.25rem 0 .5rem;color:var(--muted);font-weight:700}
+
+/* Cards */
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));padding-bottom:3rem}
+.card{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--green-500);border-radius:var(--radius);box-shadow:var(--shadow);padding:1.1rem;display:flex;flex-direction:column;gap:.5rem}
+.card.featured{border-top-color:var(--marigold-500)}
+.card h3{margin:0;font-size:1.1rem;color:var(--green-700)}
+.card .org{margin:0;font-weight:700;color:var(--muted);font-size:.92rem}
+.card p{margin:0}
+.badges{display:flex;flex-wrap:wrap;gap:.35rem}
+.badge{font-size:.76rem;font-weight:800;padding:.2rem .6rem;border-radius:999px;background:var(--green-100);color:var(--green-700)}
+.badge.age{background:var(--marigold-200);color:#3A2A00}
+.badge.star{background:var(--marigold-500);color:#1B2A22}
+.card .meta{font-size:.88rem;color:var(--muted)}
+.card .verified{font-size:.78rem;color:var(--muted);margin-top:auto}
+.card .btn{margin-top:.4rem;text-align:center}
+
+/* Footer */
+.site-footer{background:var(--green-900);color:#CFE3D6;padding:1.5rem 0;border-top:4px solid var(--marigold-500);font-size:.9rem}
+.site-footer a{color:var(--marigold-500)}
+.notice{background:var(--marigold-200);color:#3A2A00;border-left:5px solid var(--marigold-600);padding:.8rem 1rem;border-radius:8px}
+@media (prefers-reduced-motion:no-preference){.card,.btn{transition:transform .15s,box-shadow .15s}.card:hover{transform:translateY(-3px)}}
+
+/* ---- Additions: states, skip link, about page ---- */
+.skip{position:absolute;left:-999px;top:0;background:var(--marigold-500);color:#1B2A22;padding:.6rem 1rem;z-index:10;font-weight:800}
+.skip:focus{left:.5rem;top:.5rem}
+.nav a[aria-current="page"]{color:var(--marigold-500);border-bottom:2px solid var(--marigold-500)}
+.filters .check{display:flex;align-items:center;gap:.5rem;font-weight:700}
+.filters .check input{width:auto}
+.btn-link{background:none;border:0;color:var(--green-700);font:inherit;font-weight:800;text-decoration:underline;cursor:pointer;padding:0}
+.state{text-align:center;padding:2.5rem 1rem;color:var(--muted)}
+.state.error{background:var(--marigold-200);color:#3A2A00;border-radius:var(--radius)}
+.state h2{margin:0 0 .4rem;color:var(--green-700)}
+.prose{max-width:46rem;padding:2rem 0 3rem}
+.prose h1{color:var(--green-700);margin-top:0}
+.prose h2{color:var(--green-700);margin-top:2rem;border-bottom:3px solid var(--marigold-500);display:inline-block;padding-bottom:.1rem}
+.prose li{margin:.3rem 0}
+[hidden]{display:none!important}
