@@ -1,10 +1,10 @@
 /* Surrey Youth Volunteer Directory – loads listings from a published Google Sheet (CSV) */
 const CONFIG = {
   // Google Sheets: File > Share > Publish to web > "Listings" tab > CSV, then paste the link here
-  CSV_URL: "PASTE_PUBLISHED_CSV_URL_HERE",
+  CSV_URL: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQRPVFGzmMMZ2JjN5_W-28pGqy1HONWqXbXeAEG3eGwuF-rzq9G254dMiiiDXh8HlZ-sT48gDL_jOLJ/pub?gid=1937047553&single=true&output=csv",
   FALLBACK_URL: "listings.json",
-  SUBMIT_FORM_URL: "PASTE_SUBMIT_FORM_URL_HERE",
-  REPORT_FORM_URL: "PASTE_REPORT_FORM_URL_HERE",
+  SUBMIT_FORM_URL: "Phttps://docs.google.com/spreadsheets/d/e/2PACX-1vQRPVFGzmMMZ2JjN5_W-28pGqy1HONWqXbXeAEG3eGwuF-rzq9G254dMiiiDXh8HlZ-sT48gDL_jOLJ/pub?gid=1937047553&single=true&output=csv",
+  REPORT_FORM_URL: "https://docs.google.com/forms/d/e/1FAIpQLSfWF3zBL6BLub5dGadwfgE9ncMvb2bYxJquUQHjZ75ZtlBTLw/viewform?usp=header",
   AGES: [13, 14, 15, 16, 17, 18]
 };
 
